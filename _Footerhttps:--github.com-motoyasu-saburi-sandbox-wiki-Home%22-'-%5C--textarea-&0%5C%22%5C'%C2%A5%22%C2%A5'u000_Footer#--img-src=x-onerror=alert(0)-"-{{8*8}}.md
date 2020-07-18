@@ -1,1 +1,0 @@
-<a href="example.com/hoge">aaa</a>
