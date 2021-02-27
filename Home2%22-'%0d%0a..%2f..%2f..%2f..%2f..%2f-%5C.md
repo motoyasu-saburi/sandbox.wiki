@@ -1,0 +1,1 @@
+[dasdas](http://@example.com@javascript:alert(0):80)
